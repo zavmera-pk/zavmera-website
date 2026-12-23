@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zavmera-pk.github.io/zavmera-website/sitemap.xml
